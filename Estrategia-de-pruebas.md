@@ -82,9 +82,13 @@
 > >  - Análisis de datos
 > >  - Conocimientos en Backstop para análisis de imagenes
 
-> >  3er Ingeniero: 
+> >  3er Ingeniero: Ingeniero de sistemas y computación con altos conocimientos en automatización e integración de inteligencia artificial
 > > Habilidades Clave:
-> >  - Habilidad 1
+> >  - Desarrollo de algoritmos de inteligencia artificial
+> >  - Implementación de sistemas automatizados
+> >  - Integración de tecnologías de machine learning
+> >  - Optimización de procesos mediante IA
+> >  - Análisis y procesamiento de datos
 
 > >  4to Ingeniero: 
 > > Habilidades Clave:
@@ -93,6 +97,8 @@
 #### 2.3.2 Recursos Computacionales
 
 > >   - Computador MacBook Air, con sistema operativo macOS 12.6.8, con procedaro intel Core i5 de dos nucleos, 8 GB de memoria RAM, 256 de memoria en disco y con pantalla de 13 pulgadas. Este equipo es ideal para procesar pruebas de regresión visual, de genración de datos y pruebas de Extremo a Extremo. Sera el computador personal utilizado para la ejecución de la estrategia del ingeniero 1.
+
+> >   - Computador con Ryzen 7 5700G y gráfica 4060 TI de 16 GB, 32 GB de RAM, y almacenamiento de 1 TB en disco SSD. Este equipo, con su potente procesador de ocho núcleos y tarjeta gráfica de alta gama, es ideal para tareas de procesamiento intensivo, como pruebas de rendimiento, simulaciones complejas, y desarrollo de aplicaciones de inteligencia artificial. Será el computador personal utilizado para la ejecución de la estrategia del ingeniero 3.
 
 #### 2.3.3 Recursos Económicos para la contratación de servicios/personal:
 

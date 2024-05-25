@@ -70,7 +70,7 @@
 > >  1er Ingeniero: Ingeniero Industrial y de Sistemas y computación con altos conocimientos en análisis de datos y estadística. Conocimiento en el desarrollo de software y automatización de pruebas.
 > > Habilidades Clave:
 > >  - Análisis de datos
-> >  - Estadística Inferecnial
+> >  - Estadística Inferencial
 > >  - Automatización de modelos
 > >  - Conocimientos en Cucumber y puppeteer
 > >  - Proactivo y apasionado
@@ -90,15 +90,22 @@
 > >  - Optimización de procesos mediante IA
 > >  - Análisis y procesamiento de datos
 
-> >  4to Ingeniero: 
+> >  4to Ingeniero: Ingeniero de Sistemas y Computación con experiencia en desarrollo de software usando TDD y pruebas de integración.
 > > Habilidades Clave:
-> >  - Habilidad 1
+> >  - Conocimientos en Cucumber y puppeteer.
+> >  - Conocimiento en tácticas de arquitectura y patrones de diseño.
+> >  - Experiencia en despliegues en nube.
+> >  - Experiencia con metodologías ágiles de desarrollo de software.
 
 #### 2.3.2 Recursos Computacionales
 
-> >   - Computador MacBook Air, con sistema operativo macOS 12.6.8, con procedaro intel Core i5 de dos nucleos, 8 GB de memoria RAM, 256 de memoria en disco y con pantalla de 13 pulgadas. Este equipo es ideal para procesar pruebas de regresión visual, de genración de datos y pruebas de Extremo a Extremo. Sera el computador personal utilizado para la ejecución de la estrategia del ingeniero 1.
+> >   - Computador MacBook Air, con sistema operativo macOS 12.6.8, con procedaro intel Core i5 de dos nucleos, 8 GB de memoria RAM, 256 GB de memoria en disco y con pantalla de 13 pulgadas. Este equipo es ideal para procesar pruebas de regresión visual, de genración de datos y pruebas de Extremo a Extremo. Será el computador personal utilizado para la ejecución de la estrategia del ingeniero 1.
 
 > >   - Computador con Ryzen 7 5700G y gráfica 4060 TI de 16 GB, 32 GB de RAM, y almacenamiento de 1 TB en disco SSD. Este equipo, con su potente procesador de ocho núcleos y tarjeta gráfica de alta gama, es ideal para tareas de procesamiento intensivo, como pruebas de rendimiento, simulaciones complejas, y desarrollo de aplicaciones de inteligencia artificial. Será el computador personal utilizado para la ejecución de la estrategia del ingeniero 3.
+
+> >   - Computador con CPU Intel Core i3 12100KF y gráfica 4060 de 8 GB, 32 GB de RAM, y almacenamiento de 3 TB en disco SSD. Este equipo, con su potente procesador de ocho núcleos y tarjeta gráfica de alta gama. Este equipo cumple con requisitos mínimos para ejecución de pruebas de regresión visual, pruebas E2E y otro tipo de pruebas automatizadas. Será el computador personal utilizado para la ejecución de la estrategia del ingeniero 4.
+
+> >   - 20 USD en créditos para aprovechar la nube de GCP. En esta se puede desplegar la ABP para que los integrantes realicen sus pruebas a una misma instancia y en un entorno separado.
 
 #### 2.3.3 Recursos Económicos para la contratación de servicios/personal:
 

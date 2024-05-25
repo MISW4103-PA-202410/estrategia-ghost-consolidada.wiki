@@ -2,7 +2,7 @@ Welcome to the estrategia-ghost-consolidada
 
 En el Siguiente enlace encontrara la página asociada a la estrategia de pruebas dado el presupuesto del equipo
 
-[Estrategia de Pruebas]()
+[Estrategia de Pruebas](https://github.com/MISW4103-PA-202410/estrategia-ghost-consolidada/wiki/Estrategia-de-pruebas)
 
 En la sección de Issues encontrara las incidencias reportadas para la ABP ghost en su versión 5.82
 

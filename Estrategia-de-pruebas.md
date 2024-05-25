@@ -75,9 +75,12 @@
 > >  - Conocimientos en Cucumber y puppeteer
 > >  - Proactivo y apasionado
 
-> >  2do Ingeniero: 
+> >  2do Ingeniero: Ingeniero de Sistemas y Computación con altos conocimientos en desarollo de software y despliegue continuo.
 > > Habilidades Clave:
-> >  - Habilidad 1
+> >  - Optimización de algoritmos
+> >  - Conocimientos en Kraken Node
+> >  - Análisis de datos
+> >  - Conocimientos en Backstop para análisis de imagenes
 
 > >  3er Ingeniero: 
 > > Habilidades Clave:

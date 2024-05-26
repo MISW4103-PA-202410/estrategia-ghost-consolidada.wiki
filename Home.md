@@ -12,4 +12,10 @@ En el siguiente enlace encontrara la presententación relacionada con los result
 
 [Resultados semana 1]()
 
+En el siguente enlace encontrar el inventario de pruebas manuales
+[Inventarios Manuales](https://docs.google.com/spreadsheets/d/1GoxrUmAVi5pq-ZUwP0kpQj4qBvl7TTu84etpjc2Xbi4/edit?usp=sharing)
+
+
+Retrospectiva:
+
 [Retrospectiva DAKI](https://github.com/MISW4103-PA-202410/estrategia-ghost-consolidada/wiki/retrospectiva)

@@ -125,5 +125,15 @@
 
 
 ### 2.5 Distribución de Esfuerzo
+| Técnica                                     | Descripción                                                                                                                               | Esfuerzo | 1        | 2         | 3         | 4        | 5         | 6        | 7         | 8         |
+|---------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|----------|----------|-----------|-----------|----------|-----------|----------|-----------|-----------|
+| Manuales                                    | Pruebas manuales realizadas para las funcionales principales y secundarias de aplicación, con el objetivo de entender el funcionamiento y valor de la aplicación | 10       | 10 Horas |           |           |          |           |          |           |           |
+| Automatizada                                | Pruebas Unitarias Automatizadas que prueben de manera unitaria operaciones fundamentales de componentes como: post, page y tag. Usando APIS de automatización | 40       |          | 20 Horas  | 20 Horas  |          |           |          |           |           |
+| Reconocimiento                              | Pruebas de reconocimiento usando monkey-testing y aislamiento sobre las funcionalidades core de la aplicación para evaluar flujos de trabajo poco probables | 20       | 10 Horas | 10 Horas  |           |          |           |          |           |           |
+| VRT                                         | Pruebas automatizadas de regresión visual que compare la evaluación de la interfaz GUI en diferentes versiones de ghost                  | 15       |          |           | 15 Horas  |          |           |          |           |           |
+| Extremo a Extremo                           | Pruebas automatizadas de integración para validar la interacción entre los diferentes módulos del sistema. Usando APIS de automatización | 60       |          |           |           | 20 Horas | 20 Horas  |          |           |           |
+| Extremo a Extremo Basado en validación de datos | Pruebas automatizadas basadas en la validación de flujos de la aplicación a través de diferentes pools de datos                         | 60       |          |           |           |          | 20 Horas  | 20 Horas | 20 Horas  |           |
+| Automatizada                                | Pruebas automatizadas que validan la integración de Ghost con aplicaciones externas, utilizando casos de prueba que verifican la funcionalidad esperada y los flujos de trabajo normales de la integración | 20       |          |           |           |          |           |          |           | 20 Horas  |
+| Rendimiento                                 | Pruebas automatizadas que simulan situaciones de requerimientos no funcionales como disponibilidad y rendimiento                         | 31       |          |           |           |          |           | 15 Horas | 16 Horas  |           |
 
 

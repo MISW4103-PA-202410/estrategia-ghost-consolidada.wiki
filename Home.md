@@ -12,7 +12,7 @@ En el siguiente enlace encontrara la presententación relacionada con los result
 
 [Resultados semana 1](https://docs.google.com/presentation/d/1vAg8kZ_tuSfFOJRi_fVZXY0UjilNchucXNFyiRnxSts/edit?usp=sharing)
 
-[Video Resultados](https://youtu.be/4pfGtS3qZ3E)
+[Video Resultados](https://www.youtube.com/watch?v=LIkec2QkPyM)
 
 En el siguente enlace encontrar el inventario de pruebas manuales
 

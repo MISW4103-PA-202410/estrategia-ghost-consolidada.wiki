@@ -11,7 +11,8 @@ En la sección de Issues encontrara las incidencias reportadas para la ABP ghost
 En el siguiente enlace encontrara la presententación relacionada con los resultados de la estrategia para la primera semana
 
 [Resultados semana 1](https://docs.google.com/presentation/d/1vAg8kZ_tuSfFOJRi_fVZXY0UjilNchucXNFyiRnxSts/edit?usp=sharing)
-[Video Resultados]()
+
+[Video Resultados](https://youtu.be/4pfGtS3qZ3E)
 
 En el siguente enlace encontrar el inventario de pruebas manuales
 

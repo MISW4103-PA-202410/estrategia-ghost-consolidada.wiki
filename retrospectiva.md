@@ -60,6 +60,7 @@
 ## Retrospectiva:
 
 **Enlace:** [Metroretro Retrospectiva](https://metroretro.io/BO667HOGLLXD)
+**archivo en PDF**: [PDF](https://github.com/MISW4103-PA-202410/estrategia-ghost-consolidada/blob/main/daki.pdf)
 
 **Resultado:**
 - Identificación de fortalezas en el proceso de pruebas.
